@@ -1,0 +1,11 @@
+{
+    "clockLayout": "horizontal",
+    "lineHeightPercent": 0,
+    "clockSeparator": ":",
+    "hourFormat": "system",
+    "leadingZero": 0,
+    "showSeconds": 0,
+    "ampmPosition": "beside",
+    "dateFormat": "custom",
+    "customDateFormat": "yyyy年MM月dd日 ddd"
+}
