@@ -1,0 +1,237 @@
+controlStyles:
+  - target: Grid#CommandBarControlRootGrid
+    styles:
+      - Background=Transparent
+      - BorderThickness=0
+      - Height=36
+      - //Margin=0,0,0,1
+  - target: CommandBar#FileExplorerCommandBar
+    styles:
+      - Background=Transparent
+      - Margin=0,-6,-6,0
+  - target: CommandBar#NavigationCommands > Grid > Grid > Grid > ItemsControl > ItemsPresenter > StackPanel > AppBarButton
+    styles:
+      - Margin=4,8,-4,0
+  - target: Grid#FileExplorerAddressBarGrid
+    styles:
+      - HorizontalAlignment=Stretch
+      - Width=Auto
+  - target: AutoSuggestBox#FileExplorerSearchBox
+    styles:
+      - Margin=5,0,4,0
+      - //Width=190
+      - //HorizontalAlignment=Right
+  - target: Grid#NavigationBarControlGrid
+    styles:
+      - //ColumnDefinitions:=<ColumnDefinition Width="*" />
+      - Padding=0
+      - Height=51
+      - //Height=46
+      - Margin=0,0,0,1
+      - Background=Transparent
+  - target: Grid#CommandBarControlRootGrid > CommandBar > Grid > Grid > Grid > ItemsControl > ItemsPresenter > StackPanel > AppBarButton
+    styles:
+      - Margin=-4,0,-4,0
+  - target: TextBlock#TextLabel
+    styles:
+      - Transform3D:=<CompositeTransform3D TranslateX="-1" TranslateY="-1" />
+  - target: Grid#TabContainer > ContentPresenter
+    styles:
+      - Transform3D:=<CompositeTransform3D TranslateX="-1" TranslateY="-1" />
+  - target: FileExplorerExtensions.BreadcrumbBarItemControl > Grid > Button#PART_ChevronButton
+    styles:
+      - Width=16
+      - MinWidth=16
+  - target: FileExplorerExtensions.BreadcrumbBarItemControl > Grid > Button#PART_ItemButton > Grid > ContentPresenter > Grid
+    styles:
+      - Padding=4,0,4,2
+  - target: FileExplorerExtensions.FirstCrumbStackPanelControl > Microsoft.UI.Xaml.Controls.Primitives.ToggleButton#PART_RootChevronButton
+    styles:
+      - Width=16
+      - MinWidth=16
+  - target: FileExplorerExtensions.FirstCrumbStackPanelControl > Button > Grid > StackPanel > TextBlock
+    styles:
+      - Margin=0,0,0,2
+  - target: FileExplorerExtensions.BreadcrumbBarItemControl > Grid > Button#PART_LastItemContentPresenter
+    styles:
+      - Padding=4,0,4,2
+      - Margin=0,0,-1,0
+  - target: FileExplorerExtensions.FirstCrumbStackPanelControl > Button#PART_BreadCrumbBarIcon
+    styles:
+      - Margin=-4,0,-4,0
+  - target: FileExplorerExtensions.FirstCrumbStackPanelControl
+    styles:
+      - Margin=2,0,-8,0
+  - target: FileExplorerExtensions.FirstCrumbStackPanelControl > Button#PART_StatusUIProviderButton
+    styles:
+      - Padding=-2,0,2,0
+  - target: TabViewItem > Grid > Grid#TabContainer > Button#CloseButton
+    styles:
+      - Margin=0,0,-2,0
+      - //Width=24
+  - target: FileExplorerExtensions.AddressBarControl > Grid > Grid#NormalModeGrid
+    styles:
+      - Padding=2,0,0,0
+      - HorizontalAlignment=Left
+      - Width=Auto
+  - target: FileExplorerExtensions.AddressBarControl > Grid > AutoSuggestBox > Grid > TextBox > Grid > Button#DeleteButton
+    styles:
+      - Width=0
+  - target: TextBlock
+    styles:
+      - FontWeight=400
+  - target: TabViewItem
+    styles:
+      - Width=Auto
+  - target: FileExplorerExtensions.AddressBarControl > Grid#PART_LayoutRoot
+    styles:
+      - //Background=Transparent
+  - target: Grid#NormalModeGrid
+    styles:
+      - Width=Auto
+      - //HorizontalAlignment=Center
+  - target: //AutoSuggestBox#FileExplorerSearchBox > Grid > TextBox
+    styles:
+      - Background=Transparent
+      - BorderBrush:=<SolidColorBrush Color="#0000"/>
+  - target: CommandBar#NavigationCommands
+    styles:
+      - Width=Auto
+      - HorizontalAlignment=Left
+  - target: AutoSuggestBox#FileExplorerSearchBox > Grid > TextBox > Grid > Button#QueryButton
+    styles:
+      - Margin=-8,0,-2,0
+      - Width=24
+  - target: AutoSuggestBox#FileExplorerSearchBox > Grid > TextBox > Grid > Button#DeleteButton
+    styles:
+      - Width=24
+      - Margin=-4,0,6,0
+  - target: AutoSuggestBox#FileExplorerSearchBox > Grid > TextBox > Grid > ContentControl#PlaceholderTextContentPresenter
+    styles:
+      - FontSize=13
+      - Margin=-6,0,0,0
+      - //HorizontalAlignment=Center
+  - target: AutoSuggestBox#FileExplorerSearchBox > Grid > TextBox > Grid > ScrollViewer > Border > Grid > ScrollContentPresenter
+    styles:
+      - FontSize=13
+      - Margin=7,6,6,0
+      - //HorizontalAlignment=Center
+  - target: FileExplorerExtensions.AddressBarControl > Grid > AutoSuggestBox > Grid > TextBox > Grid > ScrollViewer > Border > Grid > ScrollContentPresenter
+    styles:
+      - FontSize=13
+      - Margin=7,6,0,0
+      - //HorizontalAlignment=Center
+  - target: ListViewItem > Microsoft.UI.Xaml.Controls.Primitives.ListViewItemPresenter > TextBlock
+    styles:
+      - FontSize=13
+      - Margin=-5,-10,0,-10
+  - target: Grid#NormalModeGrid > BreadcrumbBar
+    styles:
+      - HorizontalAlignment=Left
+      - Width=Auto
+  - target: FileExplorerExtensions.NavigationBarControl
+    styles:
+      - Grid.Row=2
+  - target: FileExplorerExtensions.CommandBarControl
+    styles:
+      - Grid.Row=1
+  - target: CommandBar#FileExplorerSecondaryCommandBar
+    styles:
+      - Margin=0,-6,-2,0
+  - target: Button#MoreButton
+    styles:
+      - Margin=-8,0,-8,0
+  - target: FileExplorerExtensions.CommandBarControl > Grid > CommandBar > Grid > Grid > Grid > ItemsControl > ItemsPresenter > StackPanel > AppBarButton > Grid > Border
+    styles:
+      - Margin=4,8,4,8
+  - target: Button#MoreButton > Grid > ContentPresenter
+    styles:
+      - Margin=8
+  - target: FileExplorerExtensions.CommandBarControl > Grid > CommandBar > Grid > Grid > Grid > ItemsControl > ItemsPresenter > StackPanel > AppBarSeparator
+    styles:
+      - Height=24
+      - Padding=2,0,2,0
+  - target: //CommandBarOverflowPresenter > Grid > ScrollViewer > Border > Grid > ScrollContentPresenter > ItemsPresenter > StackPanel > AppBarSeparator
+    styles:
+      - Height=5
+      - Padding=10,0,10,0
+  - target: CommandBarOverflowPresenter
+    styles:
+      - //USELESS//Background:=<WindhawkBlur BlurAmount="12" TintColor="{ThemeResource SystemChromeAltHighColor}" TintOpacity="0.8"/>
+  - target: FileExplorerExtensions.FileExplorerTabControl
+    styles:
+      - Height=38
+  - target: TabViewItem > Grid#LayoutRoot > Canvas
+    styles:
+      - Visibility=1
+  - target: //MenuFlyoutPresenter > Border > ScrollViewer > Border > Grid > ScrollContentPresenter > ItemsPresenter > StackPanel > MenuFlyoutSeparator
+    styles:
+      - Padding=10,1,10,1
+  - target: Grid#OverflowContentRoot > Grid > CommandBarOverflowPresenter > Grid > ScrollViewer > Border > Grid > ScrollContentPresenter > ItemsPresenter > StackPanel > AppBarButton > Grid > Grid > TextBlock
+    styles:
+      - Transform3D:=<CompositeTransform3D TranslateY="1" />
+  - target: Grid#OverflowContentRoot > Grid > CommandBarOverflowPresenter> Grid > ScrollViewer > Border > Grid > ScrollContentPresenter > ItemsPresenter > StackPanel > AppBarButton > Grid > Grid
+    styles:
+      - Margin=0,-2,0,-2
+  - target: AppBarButton > Grid > Grid > Grid#IconAndLabelPanel > TextBlock#TextLabel
+    styles:
+      - Height=0
+      - Width=0
+  - target: //AppBarButton > Grid
+    styles:
+      - Height=34
+      - Width=32
+      - Padding=0
+  - target: AppBarButton > Grid > Grid > Grid#IconAndLabelPanel > Microsoft.UI.Xaml.Controls.ViewBox
+    styles:
+      - //Visibility=1
+  - target: Microsoft.UI.Xaml.Controls.Primitives.CommandBarFlyoutCommandBar > Grid > Grid > Grid > Grid > ItemsControl > ItemsPresenter > StackPanel > AppBarButton
+    styles:
+      - Width=34
+      - Height=34
+      - Margin=0,-20,0,0
+  - target: Microsoft.UI.Xaml.Controls.Primitives.CommandBarFlyoutCommandBar > Grid > Grid > Grid > Grid
+    styles:
+      - MaxHeight=40
+  - target: Microsoft.UI.Xaml.Controls.Primitives.CommandBarFlyoutCommandBar > Grid > Grid > Grid > Grid > ItemsControl > ItemsPresenter > StackPanel > AppBarButton > Grid > Grid > Grid > Viewbox > Border > ContentPresenter > ImageIcon
+    styles:
+      - Transform3D:=<CompositeTransform3D TranslateX="-13" />
+  - target: AppBarButton#Windows.CompressTo
+    styles:
+      - Visibility=1
+  - target: //Grid#OuterOverflowContentRootV2 > Grid > CommandBarOverflowPresenter > Grid > ScrollViewer > Border > Grid > ScrollContentPresenter > ItemsPresenter > StackPanel > AppBarButton
+    styles:
+      - Margin=0,-2,0,-2
+  - target: TextBlock#KeyboardAcceleratorTextLabel
+    styles:
+      - Visibility=1
+  - target: AppBarButton#Windows.ModernShareFlyout
+    styles:
+      - Visibility=1
+  - target: AppBarButton#open
+    styles:
+      - Visibility=1
+  - target: AppBarButton#Open
+    styles:
+      - Visibility=1
+  - target: AppBarButton#setdesktopwallpaper
+    styles:
+      - Visibility=1
+  - target: AppBarButton#rotate90
+    styles:
+      - Visibility=1
+  - target: AppBarButton#rotate270
+    styles:
+      - Visibility=1
+  - target: Microsoft.UI.Xaml.Controls.Primitives.CommandBarFlyoutCommandBar > Grid > Grid > Grid > Grid > ItemsControl > ItemsPresenter > StackPanel > AppBarSeparator
+    styles:
+      - Visibility=1
+  - target: Microsoft.UI.Xaml.Controls.ScrollViewer > Microsoft.UI.Xaml.Controls.ScrollContentPresenter > Border
+    styles:
+      - BorderBrush:=<SolidColorBrush Color="{ThemeResource SurfaceStrokeColorDefault}" Opacity="0.8" />
+      - BorderThickness=0,0,0,1
+  - target: Grid#DetailsViewControlRootGrid
+    styles:
+      - Background=Transparent
+explorerFrameContainerHeight: 112
+xamlDiagnosticsHandling: alert

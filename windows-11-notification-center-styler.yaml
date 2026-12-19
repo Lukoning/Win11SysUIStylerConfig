@@ -1,0 +1,204 @@
+controlStyles:
+  - target: Grid#NotificationCenterGrid
+    styles:
+      - VerticalAlignment=2
+      - CornerRadius=8,8,0,0
+      - //BorderThickness=1,1,1,0
+      - Margin=0,0,0,-1
+      - Padding=0,0,0,3
+      - BorderThickness=0
+  - target: Grid#CalendarCenterGrid
+    styles:
+      - CornerRadius=1,1,8,8
+      - Margin=0,0,0,12
+      - //BorderThickness=1,0,1,1
+      - Padding=0,-2,0,-2
+      - BorderThickness=0
+  - target: ActionCenter.FocusSessionControl
+    styles:
+      - Height=0
+  - target: Border#CalendarHeaderMinimizedOverlay
+    styles:
+      - Background=#0000
+  - target: Grid#MediaTransportControlsRegion
+    styles:
+      - CornerRadius=8,8,8,8
+      - Margin=0,0,0,8
+      - //BorderThickness=1
+      - Height=120
+      - BorderThickness=0
+  - target: Grid#ControlCenterRegion
+    styles:
+      - CornerRadius=8,8,8,8
+      - //BorderThickness=1
+      - Padding=-1,0-1,-42
+      - //Padding=0,0,-2,0
+      - BorderThickness=0
+  - target: ContentControl#SlidersGroup
+    styles:
+      - Margin=-8,-15,-10,-11
+  - target: Grid#FooterGrid
+    styles:
+      - Padding=-3,-3,-3,-3
+      - Margin=0,0,0,-6
+  - target: Grid#MediaTransportControlsRoot
+    styles:
+      - Padding=16,12,10,-4
+  - target: ListView#MediaButtonsListView
+    styles:
+      - HorizontalAlignment=Left
+      - Transform3D:=<CompositeTransform3D TranslateX="-13" />
+  - target: Grid#AlbumTextAndArtContainer
+    styles:
+      - Margin=0,-15,-10,-24
+  - target: Grid#ThumbnailImage
+    styles:
+      - Transform3D:=<CompositeTransform3D TranslateX="-10" TranslateY="24" />
+  - target: ContentControl#TogglesGroup
+    styles:
+      - Height=200
+      - //Height=0
+      - Margin=-19,-10,0,0
+      - Width=368
+  - target: ControlCenter.FrameWithContentChanged#L2Frame
+    styles:
+      - Height=500
+  - target: Grid#RevealGrid
+    styles:
+      - Visibility=0
+      - //显示win10旧版结构的弹出通知
+  - target: Grid#RevealGrid2
+    styles:
+      - Visibility=1
+      - //隐藏win11新版结构的弹出通知
+  - target: ItemsControl#Footer
+    styles:
+      - Padding=-3,-3,-3,-3
+      - Margin=0,0,0,-6
+  - target: Windows.UI.Xaml.Controls.ContentControl#TogglesGroup > Windows.UI.Xaml.Controls.Primitives.ListViewItemPresenter#Root
+    styles:
+      - Height=0
+  - target: ContentControl#TogglesGroup > ContentPresenter > ControlCenter.PaginatedGridView > Grid
+    styles:
+      - BorderThickness=0,0,0,0
+      - Padding=0,0,0,-10
+  - target: Grid#NotificationCenterTopBanner
+    styles:
+      - MinHeight=31
+      - Padding=12,4,5,0
+  - target: ActionCenter.NotificationListViewHeaderItem
+    styles:
+      - Padding=-6,-6,0,-10
+  - target: ActionCenter.NotificationContentView > Grid > Grid#TitleGrid
+    styles:
+      - Height=33
+      - Margin=3,0,0,-10
+  - target: ActionCenter.ToastContentView > Grid > Grid#ImageGrid > Windows.UI.Xaml.Shapes.Ellipse#PersonableImage
+    styles:
+      - Height=45
+      - Width=45
+      - Margin=0,0,8,0
+  - target: ActionCenter.ToastContentView > Grid > Grid#ImageGrid > Windows.UI.Xaml.Shapes.Ellipse#PersonableImageBorder
+    styles:
+      - Height=45
+      - Width=45
+      - Margin=0,0,8,0
+  - target: ActionCenter.ToastContentView > Grid > Grid#ImageGrid > Border#StandardImageBorder
+    styles:
+      - Height=45
+      - Width=45
+      - Margin=0,0,8,0
+  - target: ActionCenter.ToastContentView > Grid > Grid#ImageGrid > Border#StandardImageBorder > Windows.UI.Xaml.Controls.Image#StandardImage
+    styles:
+      - Height=45
+      - Width=45
+  - target: ActionCenter.SeeMoreLessView
+    styles:
+      - Margin=-8,-6,-6,-10
+  - target: ActionCenter.NotificationContentView > Grid > Windows.UI.Xaml.Controls.StackPanel#TextContentPanel
+    styles:
+      - Margin=16,8,16,12
+  - target: ActionCenter.NotificationContentView > Grid > Grid#ImageGrid > Windows.UI.Xaml.Shapes.Ellipse#PersonableImage
+    styles:
+      - Height=45
+      - Width=45
+      - Margin=14,10,-8,14
+  - target: ActionCenter.NotificationContentView > Grid > Grid#ImageGrid > Windows.UI.Xaml.Shapes.Ellipse#PersonableImageBorder
+    styles:
+      - Height=45
+      - Width=45
+      - Margin=14,10,-8,14
+  - target: ActionCenter.NotificationContentView > Grid > Grid#ImageGrid > Border#StandardImageBorder
+    styles:
+      - Height=45
+      - Width=45
+      - Margin=14,10,-8,14
+  - target: ActionCenter.NotificationContentView > Grid > Grid#ImageGrid > Border#StandardImageBorder > Windows.UI.Xaml.Controls.Image#StandardImage
+    styles:
+      - Height=45
+      - Width=45
+  - target: ActionCenter.FlexibleToastView
+    styles:
+      - Padding=12,12,12,12
+      - Width=330
+      - HorizontalAlignment=Left
+  - target: Grid#ToastTitleBar
+    styles:
+      - Padding=0,-4,-1,4
+  - target: Grid#CalendarSection
+    styles:
+      - Margin=12,8,12,12
+  - target: ScrollViewer#CalendarControlScrollViewer
+    styles:
+      - Margin=-16,8,-16,-12
+  - target: CalendarView#CalendarControl
+    styles:
+      - Margin=0
+  - target: CalendarView#CalendarControl > Border > Grid > Grid
+    styles:
+      - Margin=-1,-4,-1,-11
+  - target: CalendarView#CalendarControl > Border > Grid > Grid#Views
+    styles:
+      - Margin=0
+  - target: Grid#ClocksSection
+    styles:
+      - Margin=0,6,0,-2
+  - target: Grid#InteractiveGrid
+    styles:
+      - Margin=12,-6,12,-4
+  - target: Grid#IntelligentActionsGrid
+    styles:
+      - Margin=12,-6,12,12
+  - target: Grid#HeaderInteractiveGrid
+    styles:
+      - Margin=12,-6,12,-4
+  - target: Windows.UI.Xaml.Controls.StackPanel#MainContent
+    styles:
+      - Margin=0
+  - target: TextBlock#ClockWithMeridian
+    styles:
+      - Margin=0,-6,0,-2
+  - target: Button#ExpandCollapseButton
+    styles:
+      - Margin=0,-40,0,-40
+  - target: StackPanel#CalendarHeader
+    styles:
+      - Orientation=Horizontal
+  - target: StackPanel#CalendarHeader > Button
+    styles:
+      - Margin=-9,-10,0,-10
+  - target: ActionCenter.NotificationContentView > Grid > Grid#ImageGrid > Border#PersonableImageBorder
+    styles:
+      - Height=45
+      - Width=45
+      - Margin=14,10,-8,14
+  - target: ActionCenter.NotificationContentView > Grid > Grid#ImageGrid > Windows.UI.Xaml.Controls.Image#PersonableImageBorder
+    styles:
+      - Height=45
+      - Width=45
+  - target: Grid#ToastGrid
+    styles:
+      - Padding=12,12,12,12
+  - target: Border
+    styles:
+      - BorderThickness=0
