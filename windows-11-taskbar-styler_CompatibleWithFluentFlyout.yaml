@@ -1,0 +1,122 @@
+controlStyles:
+  - target: Taskbar.TaskbarBackground
+    styles:
+      - Margin=-216,0,0,0
+  - target: Taskbar.TaskbarFrame
+    styles:
+      - CornerRadius=8
+      - //Background:=<AcrylicBrush TintColor="{ThemeResource SystemChromeAltHighColor}" TintOpacity="0.8" FallbackColor="{ThemeResource SystemChromeLowColor}" />
+      - Padding=216,0,216,0
+      - Width=Auto
+      - HorizontalAlignment=Center
+  - target: Taskbar.TaskbarFrame > Grid#RootGrid > Taskbar.TaskbarBackground > Grid
+    styles:
+      - Margin=0,2,0,2
+      - CornerRadius=6
+      - //BorderThickness=1,1,1,1
+      - //BorderBrush:=<SolidColorBrush Color="{ThemeResource SurfaceStrokeColorDefault}" Opacity="0.8" />
+  - target: Rectangle#BackgroundStroke
+    styles:
+      - Visibility=Collapsed
+  - target: Taskbar.AugmentedEntryPointButton#AugmentedEntryPointButton > Taskbar.TaskListButtonPanel#ExperienceToggleButtonRootPanel
+    styles:
+      - Margin=0
+  - target: Grid#SystemTrayFrameGrid
+    styles:
+      - Background:=<AcrylicBrush TintColor="{ThemeResource SystemChromeAltHighColor}" TintOpacity="0.8" FallbackColor="{ThemeResource SystemChromeLowColor}" />
+      - CornerRadius=8,0,0,8
+      - BorderThickness=4,4,0,4
+      - BorderBrush:=<SolidColorBrush Color="#000000" Opacity="0" />
+      - Padding=2,-5,0,-5
+      - Margin=0,0,0,0
+  - target: SystemTray.Stack#ShowDesktopStack
+    styles:
+      - Margin=-3,0,-5,0
+  - target: Taskbar.Gripper#GripperControl
+    styles:
+      - MinWidth=24
+      - Width=Auto
+  - target: Microsoft.UI.Xaml.Controls.ItemsRepeater#TaskbarFrameRepeater
+    styles:
+      - Margin=1,0,1,0
+  - target: Microsoft.UI.Xaml.Controls.ItemsRepeater#TaskbarFrameRepeater > Taskbar.ExperienceToggleButton
+    styles:
+      - Margin=-1,0,-1,0
+  - target: Microsoft.UI.Xaml.Controls.ItemsRepeater#TaskbarFrameRepeater > Taskbar.TaskListButton
+    styles:
+      - Margin=-1,0,-1,0
+  - target: SystemTray.NotifyIconView
+    styles:
+      - Margin=-2,0,-2,0
+  - target: SystemTray.NotifyIconView > Grid
+    styles:
+      - Margin=2,0,2,0
+  - target: SystemTray.NotifyIconView > Grid > Border
+    styles:
+      - Margin=0,7,0,7
+  - target: SystemTray.ChevronIconView
+    styles:
+      - Margin=-2,0,-2,0
+  - target: SystemTray.ChevronIconView > Grid
+    styles:
+      - Margin=2,0,2,0
+  - target: SystemTray.ChevronIconView > Grid > Border
+    styles:
+      - Margin=0,7,0,7
+  - target: SystemTray.IconView
+    styles:
+      - Margin=-2,0,-2,0
+  - target: SystemTray.IconView > Grid
+    styles:
+      - Margin=2,0,2,0
+  - target: SystemTray.IconView > Grid > Border
+    styles:
+      - Margin=0,7,0,7
+  - target: SystemTray.OmniButton
+    styles:
+      - Margin=-2,0,-2,0
+  - target: SystemTray.OmniButton > Grid
+    styles:
+      - Margin=2,0,2,0
+  - target: SystemTray.OmniButton > Grid > Border
+    styles:
+      - Margin=0,7,0,7
+  - target: SystemTray.DateTimeIconContent
+    styles:
+      - Margin=-2,0,-2,0
+  - target: SystemTray.DateTimeIconContent > Grid > StackPanel
+    styles:
+      - Spacing=-3
+  - target: SystemTray.LanguageTextIconContent
+    styles:
+      - Width=Auto
+  - target: SystemTray.AdaptiveTextBlock#LanguageInnerTextBlock
+    styles:
+      - Margin=6,0,6,0
+  - target: SystemTray.NotificationAreaOverflow > Grid > ItemsControl > ItemsPresenter > WrapGrid > ContentPresenter
+    styles:
+      - Margin=-3
+  - target: SystemTray.NotificationAreaOverflow > Grid > ItemsControl > ItemsPresenter > WrapGrid > ContentPresenter > SystemTray.NotifyIconView > Grid
+    styles:
+      - Margin=5
+  - target: SystemTray.NotificationAreaOverflow > Grid > ItemsControl > ItemsPresenter > WrapGrid > ContentPresenter > SystemTray.NotifyIconView > Grid > Border
+    styles:
+      - Margin=0,-2,0,-2
+  - target: SystemTray.NotificationAreaOverflow > Grid > ItemsControl > ItemsPresenter > WrapGrid
+    styles:
+      - Margin=3
+  - target: Grid#SystemTrayFrameGrid > SystemTray.Stack#NotifyIconStack
+    styles:
+      - Grid.Column = 3
+  - target: Grid#SystemTrayFrameGrid > SystemTray.NotificationAreaIcons
+    styles:
+      - Grid.Column = 4
+  - target: Grid#SystemTrayFrameGrid > SystemTray.Stack#MainStack
+    styles:
+      - Grid.Column = 0
+  - target: Grid#SystemTrayFrameGrid > SystemTray.Stack#NonActivatableStack
+    styles:
+      - Grid.Column = 1
+  - target: Grid#SystemTrayFrameGrid > SystemTray.Stack#SecondaryClockStack
+    styles:
+      - Grid.Column = 2
